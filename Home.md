@@ -34,3 +34,38 @@ La implementación de la plataforma web "HouseMaster" traerá los siguientes ben
 <img width="648" height="391" alt="image" src="https://github.com/user-attachments/assets/d8032d34-19aa-46d8-a08f-50e6a4b87611" />
 
 # Implementación en Django 
+## Repartición de clases a programar
+- Cliente & Agente: Nicolás Zapata
+- Propiedad & Visita: Samuel López
+- Pago & Contacto: Santiago Sanchez
+
+## Roles del equipo
+- Arquitecto: Nicolás Zapata
+- Desarrolladores: Santiago Lara & Samuel López
+
+## Guía de estilo de programación
+### Organización del Proyecto
+- Usar arquitectura en aplicaciones Django: core, accounts, properties, visits
+- Cada aplicación debe tener: models.py, views.py, urls.py, forms.py, templates. (Si es necesario para la clase que este creando)
+- Evitar poner demasiada lógica en views.py, mejor usar services o utils
+- Para los Templates crear una carpeta dentro de cada app
+
+### Buenas Prácticas
+- Documentar funciones con docstrings cortos
+- Comentar solo lo que no sea obvio
+- Mantener código en inglés (modelos, funciones) y textos visibles al usuario en español
+
+## Reglas de programación
+### Reglas para Modelos
+- Mantener los nombres de campos en inglés (title, price, created_at)
+- Evitar lógica de negocio dentro del modelo
+### Reglas para Vistas (Views)
+- El código de una vista debe ser corto
+- Todas las vistas que muestren contenido deben renderizar un template
+- Si una vista requiere login, usar el decorador @login_required
+### Reglas para Rutas (URLs)
+- Cada aplicación debe tener su propio urls.py
+- Las rutas deben estar nombradas (name="property_list", name="visit_create")
+### Reglas para Templates
+- Todos los templates deben ser HTML
+- Los textos visibles al usuario deben estar en español, pero el código en inglés
