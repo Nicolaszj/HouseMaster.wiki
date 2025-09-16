@@ -11,7 +11,9 @@ HouseMaster es una plataforma digital para la gestión y promoción de bienes ra
 --------------------------------------------------
 # Links
 [Entregable](./Entregable)
+
 [Guía de estilo de programación](./Guía de estilo de programación)
+
 [Reglas de programación](./Reglas de programación)
 
  
