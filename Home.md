@@ -8,3 +8,8 @@ HouseMaster es una plataforma digital para la gestión y promoción de bienes ra
 # Roles del equipo
 - Arquitecto: Nicolás Zapata
 - Desarrolladores: Santiago Lara & Samuel López
+--------------------------------------------------
+#Links
+[Entregable](./Entregable)
+
+ 
