@@ -12,6 +12,7 @@ HouseMaster es una plataforma digital para la gestión y promoción de bienes ra
 # Links
 [Entregable](./Entregable)
 
-[Guía de estilo de programación](./Guía de estilo de programación)
+[Guía de estilo de programación](https://github.com/Nicolaszj/HouseMaster/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 
-[Reglas de programación](./Reglas_de_programación)
+[Reglas de programación](https://github.com/Nicolaszj/HouseMaster/wiki/Reglas-de-programaci%C3%B3n)
+
