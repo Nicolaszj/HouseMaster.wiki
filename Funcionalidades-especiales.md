@@ -9,7 +9,7 @@
 
 ### ubicacion: HouseMaster/visits/Views
 
-# 2. favoritos:
+# 3. favoritos:
 <img width="1914" height="930" alt="image" src="https://github.com/user-attachments/assets/242070ef-fc64-454b-8ce9-ca30a062faa3" />
 <img width="1898" height="903" alt="image" src="https://github.com/user-attachments/assets/f02bfd1e-354c-4a6d-a0c2-82f1cffee8a9" />
 
