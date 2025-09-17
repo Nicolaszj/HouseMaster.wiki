@@ -14,3 +14,10 @@
 <img width="1898" height="903" alt="image" src="https://github.com/user-attachments/assets/f02bfd1e-354c-4a6d-a0c2-82f1cffee8a9" />
 
 ### ubicación HouseMaster/property/Views
+
+# 4. Chatbot
+<img width="368" height="343" alt="image" src="https://github.com/user-attachments/assets/274e528e-f9d0-467d-8037-69b29b2eadcb" />
+
+### ubicación HouseMaster/propiedades HouseMaster/core/views.py
+
+
