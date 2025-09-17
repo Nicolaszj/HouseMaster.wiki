@@ -29,7 +29,7 @@ La implementación de la plataforma web "HouseMaster" traerá los siguientes ben
 - Para el Cliente (Usuario Final): Facilitará el proceso de búsqueda de vivienda al ofrecer una herramienta intuitiva y accesible desde cualquier lugar. Permitirá a los potenciales clientes filtrar propiedades según sus intereses y acceder a información detallada de forma inmediata, ahorrándoles tiempo y esfuerzo. 
 
 # Diagrama de clases 
-<img width="1544" height="650" alt="image" src="https://github.com/user-attachments/assets/123d603e-0c70-4d25-957c-4ee892886094" />
+<img width="1263" height="628" alt="image" src="https://github.com/user-attachments/assets/41597c1d-8488-4d8f-a012-d23071511fbe" />
 
 
 # Diagrama de arquitectura
