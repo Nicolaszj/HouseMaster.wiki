@@ -33,4 +33,4 @@ La implementación de la plataforma web "HouseMaster" traerá los siguientes ben
 
 
 # Diagrama de arquitectura
-<img width="648" height="391" alt="image" src="https://github.com/user-attachments/assets/d8032d34-19aa-46d8-a08f-50e6a4b87611" />
+<img width="822" height="419" alt="image" src="https://github.com/user-attachments/assets/e8208f5c-5185-4259-becb-ca10c41bf9d3" />
