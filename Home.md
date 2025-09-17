@@ -10,9 +10,12 @@ HouseMaster es una plataforma digital para la gestión y promoción de bienes ra
 - Desarrolladores: Santiago Lara & Samuel López
 --------------------------------------------------
 # Links
-[Entregable](./Entregable)
+### [Entregable](./Entregable)
 
-[Guía de estilo de programación](https://github.com/Nicolaszj/HouseMaster/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
+### [Guía de estilo de programación](https://github.com/Nicolaszj/HouseMaster/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 
-[Reglas de programación](https://github.com/Nicolaszj/HouseMaster/wiki/Reglas-de-programaci%C3%B3n)
+### [Reglas de programación](https://github.com/Nicolaszj/HouseMaster/wiki/Reglas-de-programaci%C3%B3n)
 
+### [Funcionalidades especiales](https://github.com/Nicolaszj/HouseMaster/wiki/Funcionalidades-especiales)
+
+### [Presentación](https://prezi.com/view/C4cWkLh0YFFUEvDFUYpp/?referral_token=PUf94plnB3FN)
